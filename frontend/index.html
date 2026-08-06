@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Kishan Mitra AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>🌾 Kishan Mitra AI</h1>
+
+        <p>AI Powered Agriculture Document Assistant</p>
+
+    </div>
+
+    <div class="upload-box">
+
+        <h2>Upload Agriculture PDF</h2>
+
+        <input
+                type="file"
+                id="pdfFile"
+                accept=".pdf"
+        >
+
+        <button
+                onclick="uploadPDF()">
+
+            Upload PDF
+
+        </button>
+
+        <p id="uploadStatus"></p>
+
+    </div>
+
+    <div class="chat-box">
+
+        <h2>Ask Questions</h2>
+
+        <textarea
+
+                id="question"
+
+                rows="4"
+
+                placeholder="Example: What fertilizer is recommended for rice?">
+
+        </textarea>
+
+        <button
+                onclick="askQuestion()">
+
+            Ask AI
+
+        </button>
+
+    </div>
+
+    <div class="response-box">
+
+        <h2>Answer</h2>
+
+        <div id="answer">
+
+            Waiting for your question...
+
+        </div>
+
+        <br>
+
+        <h3>Source Pages</h3>
+
+        <div id="pages">
+
+            --
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
